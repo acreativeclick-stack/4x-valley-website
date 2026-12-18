@@ -1,0 +1,37 @@
+4X VALLEY — DEMO AUTHENTICATION
+Version 2.4.0
+
+OPEN
+Use the shared Sign in link or open sign-in.html through an HTTP preview.
+Registration: register.html. Password recovery: forgot-password.html.
+
+SAMPLE LOGIN
+Email: learner@example.com
+Password: ValleyDemo123!
+Select Use demo details to fill these values automatically.
+Verification code: 482615 (also shown on the verification screen).
+
+FLOWS
+Sign in: sample credentials -> verification -> demo signed-in view -> sign out.
+Register: sample name/email, matching passwords -> verification -> demo account.
+Reset: sample email -> verification -> matching new passwords -> confirmation.
+The reset preview does not change the sample login or any real password.
+
+SCOPE
+This is a working frontend demonstration, with no user database, authentication
+server, email delivery, durable session, real OTP/MFA or access protection.
+Credentials are not transmitted or persisted. Refreshing clears demo state.
+Existing paid enrolment and member-playback connections stay disabled.
+
+SOURCE
+src/auth-demo-pages.mjs contains the forms and connected states.
+src/auth-demo.css contains the scoped layouts.
+src/auth-demo.js handles the local demonstration and sample values.
+The hashed demo script loads only on the three account pages.
+
+REAL AUTHENTICATION HANDOFF
+Replace sample-value checks and the fixed code with the chosen server-side
+authentication service. It must own account creation, credential validation,
+email verification, expiring reset codes/links, sessions and access decisions.
+Do not use this static demo to protect private data or paid course content.
+Review the existing privacy/operator requirements for the actual integration.

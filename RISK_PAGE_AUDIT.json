@@ -1,10 +1,11 @@
 {
-  "checkedAt": "2026-12-18T14:50:00.755Z",
-  "version": "2.3.1-eu-education",
+  "checkedAt": "2026-12-18T19:15:23.280Z",
+  "version": "2.4.0-eu-education",
   "assets": {
-    "css": "styles.2de5cf6ca9.css",
+    "css": "styles.0c11288ee2.css",
     "js": "app.b71ab03385.js",
     "privacy": "privacy.623dab795a.js",
+    "auth": "auth-demo.d661f16243.js",
     "consentSettings": {
       "available": {
         "functional": true,
@@ -633,10 +634,10 @@
   },
   "bodyVerification": {
     "sha256": "c5453e7d19c9eacc468e03ab100036f3bf7e4182d4888ef9de48ad4432ffacbb",
-    "matchesPreviousVersion": "2.3.0-eu-education",
-    "verifiedAt": "2026-12-18T14:50:00.755Z"
+    "matchesPreviousVersion": "2.3.1-eu-education",
+    "verifiedAt": "2026-12-18T19:15:23.280Z"
   },
   "historicalContentAndNativeChecksAt": "2026-11-18T18:20:29.440Z",
-  "method": "Six fresh layout checks; unchanged page content retains its separately dated native/content evidence. Contact handler tests rerun against the current application script.",
+  "method": "Six fresh layout checks; prior native/content evidence retained for byte-identical main content. Contact handler tests rerun.",
   "changedPageViewportChecks": 288
 }

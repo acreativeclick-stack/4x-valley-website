@@ -1,3 +1,7 @@
+2.4.0
+Added branded demo sign-in, registration, email verification, password reset,
+signed-in view and sign out. No real accounts or stored credentials.
+
 2.3.1
 Desktop Courses, Learning and Software submenus open on mouse hover.
 Removed the pointer gap; preserved keyboard navigation and mobile tap controls.

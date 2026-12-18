@@ -1,6 +1,6 @@
 # 4X Valley education website
 
-Version **2.3.1**. Responsive static website with 48 pages, local brand assets,
+Version **2.4.0**. Responsive static website with 48 pages, local brand assets,
 Magnific hero images, risk information and opt-in device-storage controls.
 
 This snapshot is prepared for private technical review and hosting setup.
@@ -42,6 +42,8 @@ The preview is served at `http://127.0.0.1:8743/`.
 - `RISK_WARNING_AUDIT.json`: current warning, layout and default-control checks.
 - `SOCIAL_LINKS_AUDIT.json`: Facebook/Instagram page and footer checks.
 - `RISK_PAGE_AUDIT.json`: six risk-page checks after draft-panel removal; unchanged-page coverage is verified by SHA-256.
+- `AUTH_DEMO_AUDIT.json`: 21 demo authentication flow checks and seven dynamic-state layout checks.
+- `AUTHENTICATION_DEMO_GUIDE.txt`: sample details, frontend behavior and the real-authentication handoff.
 - `HOVER_MENU_AUDIT.json`: native hover, pointer movement, keyboard, mobile and submenu-link checks.
 - `TRAINER_REMOVAL_AUDIT.json`: trainer sections, profiles, portraits and shared links removed; 288 current responsive checks.
 - `CONTACT_FORM_AUDIT.json`: responsive form and native invalid-input checks.
@@ -59,3 +61,11 @@ The form prepares an email draft to **contact@4xvalley.com** using the visitor's
 email app. The visitor reviews and sends it there. Automatic website delivery
 requires a separately configured form/mail service. No enquiry is sent or saved
 by the static website itself.
+
+## Demo authentication
+
+The Sign in link opens a working frontend preview with registration, six-digit
+verification, password reset, a signed-in view and sign out. Use **learner@example.com**
+with **ValleyDemo123!**, then enter **482615**. The sample-fill button is also
+available. No real accounts, email delivery, stored passwords or durable sessions
+are created. See `AUTHENTICATION_DEMO_GUIDE.txt` before connecting a backend.

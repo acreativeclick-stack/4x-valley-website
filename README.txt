@@ -1,5 +1,5 @@
 4X VALLEY — EU EDUCATION WEBSITE HANDOFF
-Version 2.3.1
+Version 2.4.0
 
 STATUS: READY FOR PRIVATE TECHNICAL REVIEW / HOSTING SETUP
 NOT CLEARED FOR PUBLIC EU LAUNCH WHILE OWNER DETAILS / REVIEWS ARE PENDING.
@@ -28,9 +28,9 @@ SCOPE CHANGES
   retained so existing links still resolve; this is not a promise of outcomes.
 - Copy trading is a general information page, without a service/execution link.
 - Kept general educational materials and illustrative chart interaction.
-- Paid offers, prices, account sign-in/reset and lesson-playback portal links
-  are not enabled. The old portal and actual recordings were not certified.
-  Public information pages explain this honestly. No fake forms or payments.
+- Paid offers, prices and the real member/lesson-playback portal remain disabled.
+  Sign-in, registration and password reset now have explicitly labelled demo
+  flows. They create no real accounts and do not enable protected playback.
 
 COOKIE / DEVICE-STORAGE CONTROLS
 First layer: Reject all, Accept all, Manage preferences. Reject and Accept use
@@ -125,7 +125,7 @@ BROWSER_QA.json: earlier 17 November responsive/UI/storage checks and limits.
 CONTROL_VISIBILITY_AUDIT.json: 2.0.1 text visibility regression checks for all
 52-page historical snapshot, including menus and privacy preferences.
 Current 48-page default control checks are in RISK_WARNING_AUDIT.json.
-RISK_WARNING_AUDIT.json: current 2.3.1 coverage of the warning, page layout and
+RISK_WARNING_AUDIT.json: current 2.4.0 coverage of the warning, page layout and
 default control visibility at six viewport widths on every page.
 HERO_IMAGE_AUDIT.json: current hero-image loading, responsive sizes and placement.
 HERO_IMAGE_PROVENANCE.json: Magnific creations, page mapping and credit costs.
@@ -194,3 +194,12 @@ Courses, Learning and Software open when a mouse pointer hovers over them.
 The panels meet their triggers without a gap, stay open while using their links,
 and close when the pointer leaves. Enter/Tab/Escape navigation and mobile taps
 remain available. HOVER_MENU_AUDIT.json records native interaction checks.
+
+DEMO AUTHENTICATION — VERSION 2.4.0
+Branded sign-in, registration and reset pages are connected to the shared menus.
+The demo includes form validation, password visibility, six-digit verification,
+resend/back controls, a signed-in view and sign out. All state stays in page
+memory and resets on reload. No passwords are sent, saved or used for real
+authentication. Read AUTHENTICATION_DEMO_GUIDE.txt for test details and handoff.
+AUTH_DEMO_AUDIT.json records 21 native flow checks and seven dynamic-state
+layout checks, alongside 288 checks of the 48-page website at six widths.

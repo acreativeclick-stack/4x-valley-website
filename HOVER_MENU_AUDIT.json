@@ -1,10 +1,11 @@
 {
   "checkedAt": "2026-12-18T14:50:00.755Z",
-  "version": "2.3.1-eu-education",
+  "version": "2.4.0-eu-education",
   "assets": {
-    "css": "styles.2de5cf6ca9.css",
+    "css": "styles.0c11288ee2.css",
     "js": "app.b71ab03385.js",
     "privacy": "privacy.623dab795a.js",
+    "auth": "auth-demo.d661f16243.js",
     "consentSettings": {
       "available": {
         "functional": true,
@@ -247,5 +248,13 @@
   "screenshots": [
     "review-previews/learning-hover-desktop.jpg",
     "review-previews/software-hover-desktop.jpg"
-  ]
+  ],
+  "carriedForward": {
+    "fromVersion": "2.3.1-eu-education",
+    "nativeChecksAt": "2026-12-18T14:50:00.755Z",
+    "verifiedAt": "2026-12-18T19:15:23.280Z",
+    "navigationScriptUnchanged": true,
+    "existingCssPreservedAsPrefix": true,
+    "note": "Only scoped authentication CSS was appended. Existing native hover/keyboard/mobile evidence is retained; current default layout was rechecked across all 48 pages."
+  }
 }

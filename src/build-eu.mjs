@@ -33,11 +33,12 @@ if(config.consent.meta.approved&&(!marketing||launchBlockers.length))throw Error
 const hash=value=>crypto.createHash('sha256').update(value).digest('hex').slice(0,10);
 const available={functional:config.consent.functional,analytics:false,marketing};
 const consentSettings={available,retentionDays:config.consent.retentionDays,metaPixelId:marketing?config.consent.meta.pixelId:'',signature:hash(JSON.stringify({policyVersion:config.consent.policyVersion,available,meta:marketing?config.consent.meta.pixelId:'none',purposes:'favorites-study;meta-pageview-audiences'}))};
-const css=baseCss.replace(/url\([^)]*hero-background[^)]*\)/g,'none')+'\n'+fs.readFileSync(path.join(srcDir,'pages.css'),'utf8')+'\n'+fs.readFileSync(path.join(srcDir,'privacy.css'),'utf8');
+const css=baseCss.replace(/url\([^)]*hero-background[^)]*\)/g,'none')+'\n'+fs.readFileSync(path.join(srcDir,'pages.css'),'utf8')+'\n'+fs.readFileSync(path.join(srcDir,'privacy.css'),'utf8')+'\n'+fs.readFileSync(path.join(srcDir,'auth-demo.css'),'utf8');
 const js=fs.readFileSync(path.join(srcDir,'app.js'),'utf8');
+const auth=fs.readFileSync(path.join(srcDir,'auth-demo.js'),'utf8');
 const privacy='(()=>{\n"use strict";\nconst CONSENT_SETTINGS='+JSON.stringify(consentSettings)+';\n'+fs.readFileSync(path.join(srcDir,'consent-core.mjs'),'utf8').replace(/^export /gm,'')+'\n'+fs.readFileSync(path.join(srcDir,'privacy.js'),'utf8')+'\n})();';
-const assets={css:`styles.${hash(css)}.css`,js:`app.${hash(js)}.js`,privacy:`privacy.${hash(privacy)}.js`,consentSettings,staging:launchBlockers.length>0};
-for(const [key,content] of [['css',css],['js',js],['privacy',privacy]])fs.writeFileSync(path.join(out,assets[key]),content);
+const assets={css:`styles.${hash(css)}.css`,js:`app.${hash(js)}.js`,privacy:`privacy.${hash(privacy)}.js`,auth:`auth-demo.${hash(auth)}.js`,consentSettings,staging:launchBlockers.length>0};
+for(const [key,content] of [['css',css],['js',js],['privacy',privacy],['auth',auth]])fs.writeFileSync(path.join(out,assets[key]),content);
 const pages=makePages(consentSettings);
 if(new Set(pages.map(p=>p.file)).size!==pages.length)throw Error('Duplicate page');
 for(const page of pages)fs.writeFileSync(path.join(out,page.file),documentPage(page,page.body,assets));
@@ -56,7 +57,7 @@ const legalSources=[
  ['https://europa.eu/youreurope/business/selling-in-eu/selling-goods-services/ecommerce-distance-selling/index_en.htm','Seller identity, total price, distance-contract and digital-content consumer information.'],
  ['https://eur-lex.europa.eu/eli/dir/2023/2673/oj/eng','Online withdrawal-function requirements; national measures apply from 19 June 2026. Actual contracting platform requires review.']
 ].map(([url,usedFor])=>({url,usedFor}));
-const manifest={name:config.name,version:'2.3.1-eu-education',generatedAt:new Date().toISOString(),mode:config.mode,origin:config.origin,pageCount:pages.length,pages:pages.map(({body,...p})=>p),assets,staging:assets.staging,publicLaunchReady:!assets.staging,placeholdersPermitted:config.allowPlaceholders,placeholderFields:missing,launchBlockers,paidEnrolmentEnabled:false,legacyPortalConnected:false,externalRuntimeDependencies:marketing?[{type:'consented advertising only',url:'https://connect.facebook.net/en_US/fbevents.js'}]:[],sources:[...sourceReferences,...legalSources]};
+const manifest={name:config.name,version:'2.4.0-eu-education',generatedAt:new Date().toISOString(),mode:config.mode,origin:config.origin,pageCount:pages.length,pages:pages.map(({body,...p})=>p),assets,staging:assets.staging,publicLaunchReady:!assets.staging,placeholdersPermitted:config.allowPlaceholders,placeholderFields:missing,launchBlockers,paidEnrolmentEnabled:false,legacyPortalConnected:false,externalRuntimeDependencies:marketing?[{type:'consented advertising only',url:'https://connect.facebook.net/en_US/fbevents.js'}]:[],sources:[...sourceReferences,...legalSources]};
 fs.writeFileSync(path.join(project,'SITE_MANIFEST.json'),JSON.stringify(manifest,null,2));
 fs.writeFileSync(path.join(project,'CONTENT_SOURCES.json'),JSON.stringify(manifest.sources,null,2));
 console.log(JSON.stringify({pages:pages.length,output:out,staging:assets.staging,launchBlockers:launchBlockers.length,marketing,assets:{css:assets.css,js:assets.js,privacy:assets.privacy}}));

@@ -1,10 +1,11 @@
 {
-  "checkedAt": "2026-12-18T14:50:00.755Z",
-  "version": "2.3.1-eu-education",
+  "checkedAt": "2026-12-18T19:15:23.280Z",
+  "version": "2.4.0-eu-education",
   "assets": {
-    "css": "styles.2de5cf6ca9.css",
+    "css": "styles.0c11288ee2.css",
     "js": "app.b71ab03385.js",
     "privacy": "privacy.623dab795a.js",
+    "auth": "auth-demo.d661f16243.js",
     "consentSettings": {
       "available": {
         "functional": true,
@@ -48,7 +49,7 @@
   "failures": [],
   "consoleErrors": [],
   "passed": true,
-  "method": "48 pages rechecked at six widths after the shared desktop-menu behavior and gap correction. Native hover, keyboard and mobile tests are recorded in HOVER_MENU_AUDIT.json.",
+  "method": "Fresh checks of all 48 pages at six widths, including the three demo authentication pages.",
   "retiredPages": [
     "trainers.html",
     "trainer-magda-karapetyan.html",

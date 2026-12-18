@@ -1,0 +1,262 @@
+{
+  "checkedAt": "2026-12-18T19:15:23.280Z",
+  "version": "2.4.0-eu-education",
+  "assets": {
+    "css": "styles.0c11288ee2.css",
+    "js": "app.b71ab03385.js",
+    "privacy": "privacy.623dab795a.js",
+    "auth": "auth-demo.d661f16243.js",
+    "consentSettings": {
+      "available": {
+        "functional": true,
+        "analytics": false,
+        "marketing": false
+      },
+      "retentionDays": 180,
+      "metaPixelId": "",
+      "signature": "738409b721"
+    },
+    "staging": true
+  },
+  "pageCount": 48,
+  "viewportChecks": 288,
+  "viewports": [
+    {
+      "width": 320,
+      "height": 812
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900
+    },
+    {
+      "width": 1366,
+      "height": 1000
+    },
+    {
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [],
+  "passed": true,
+  "method": "Fresh checks of all 48 pages at six widths, including the three demo authentication pages.",
+  "authPages": [
+    "sign-in.html",
+    "register.html",
+    "forgot-password.html"
+  ],
+  "authPageViewportChecks": 18,
+  "functionalChecks": [
+    {
+      "name": "Sign-in requires an email",
+      "passed": true
+    },
+    {
+      "name": "Malformed email is rejected",
+      "passed": true
+    },
+    {
+      "name": "Wrong demo credentials show an error",
+      "passed": true
+    },
+    {
+      "name": "Password visibility can be toggled",
+      "passed": true
+    },
+    {
+      "name": "Sample login opens verification and clears password",
+      "passed": true
+    },
+    {
+      "name": "Incorrect verification code is rejected",
+      "passed": true
+    },
+    {
+      "name": "Resend explicitly says no email was sent",
+      "passed": true
+    },
+    {
+      "name": "Correct code opens the demo signed-in view",
+      "passed": true
+    },
+    {
+      "name": "Sign out clears the demo form",
+      "passed": true
+    },
+    {
+      "name": "Registration rejects mismatched passwords",
+      "passed": true
+    },
+    {
+      "name": "Registration opens verification and clears passwords",
+      "passed": true
+    },
+    {
+      "name": "Registration verification shows the supplied demo name",
+      "passed": true
+    },
+    {
+      "name": "Reload clears the demo sign-in state",
+      "passed": true
+    },
+    {
+      "name": "Password reset starts with email verification",
+      "passed": true
+    },
+    {
+      "name": "Verified reset advances to new password",
+      "passed": true
+    },
+    {
+      "name": "Password reset rejects mismatched confirmation",
+      "passed": true
+    },
+    {
+      "name": "Reset finishes and clears passwords without claiming a real reset",
+      "passed": true
+    },
+    {
+      "name": "Signed-in demo links to the learning library",
+      "passed": true
+    },
+    {
+      "name": "Enter submits sign-in from the password field",
+      "passed": true
+    },
+    {
+      "name": "Enter submits the verification code",
+      "passed": true
+    },
+    {
+      "name": "Mobile navigation opens the sign-in page",
+      "passed": true
+    }
+  ],
+  "functionalTestCount": 21,
+  "stageChecks": [
+    {
+      "flow": "sign-in",
+      "stage": "verify",
+      "width": 390,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 6,
+        "controls": 28,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 375,
+        "width": 375
+      }
+    },
+    {
+      "flow": "sign-in",
+      "stage": "success",
+      "width": 390,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 6,
+        "controls": 28,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 375,
+        "width": 375
+      }
+    },
+    {
+      "flow": "reset",
+      "stage": "verify-long-email",
+      "width": 390,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 6,
+        "controls": 28,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 375,
+        "width": 375
+      }
+    },
+    {
+      "flow": "reset",
+      "stage": "new-password",
+      "width": 390,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 6,
+        "controls": 28,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 375,
+        "width": 375
+      }
+    },
+    {
+      "flow": "reset",
+      "stage": "success",
+      "width": 390,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 5,
+        "controls": 27,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 375,
+        "width": 375
+      }
+    },
+    {
+      "flow": "register",
+      "stage": "verify",
+      "width": 1366,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 6,
+        "controls": 34,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1351,
+        "width": 1351
+      }
+    },
+    {
+      "flow": "register",
+      "stage": "success",
+      "width": 1366,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 6,
+        "controls": 34,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1351,
+        "width": 1351
+      }
+    }
+  ],
+  "authScriptSha256": "d661f162431905f4b258d77cf8048562c748d28ac55303a94c489c3a1ca590fa",
+  "realAuthentication": false,
+  "credentialPersistence": false,
+  "implementationCheck": "Demo module contains no network, cookie, storage or navigation-based credential handling.",
+  "screenshots": [
+    "review-previews/auth-sign-in-desktop.jpg",
+    "review-previews/auth-verification-mobile.jpg",
+    "review-previews/auth-success-desktop.jpg"
+  ]
+}

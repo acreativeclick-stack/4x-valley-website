@@ -1,7 +1,7 @@
 {
   "name": "4X Valley",
-  "version": "2.3.1-eu-education",
-  "generatedAt": "2026-12-18T14:43:54.007Z",
+  "version": "2.4.0-eu-education",
+  "generatedAt": "2026-12-18T19:09:27.297Z",
   "mode": "eu-education-only",
   "origin": "https://4xvalley.com",
   "pageCount": 48,
@@ -158,24 +158,27 @@
     },
     {
       "file": "sign-in.html",
-      "title": "Member access",
-      "description": "Member-account connections are currently paused.",
+      "title": "Welcome back.",
+      "description": "Sign in to the 4X Valley demo learning space.",
       "group": "Account",
-      "noindex": true
+      "noindex": true,
+      "authDemo": true
     },
     {
       "file": "register.html",
-      "title": "New enrolments",
-      "description": "New accounts and paid enrolments are currently unavailable.",
+      "title": "Your next chapter starts here.",
+      "description": "Preview creating a 4X Valley learning account.",
       "group": "Account",
-      "noindex": true
+      "noindex": true,
+      "authDemo": true
     },
     {
       "file": "forgot-password.html",
-      "title": "Account assistance",
-      "description": "The separate password-recovery service is not connected to this website.",
+      "title": "Reset your password.",
+      "description": "Preview the 4X Valley password-reset process.",
       "group": "Account",
-      "noindex": true
+      "noindex": true,
+      "authDemo": true
     },
     {
       "file": "platforms.html",
@@ -308,9 +311,10 @@
     }
   ],
   "assets": {
-    "css": "styles.2de5cf6ca9.css",
+    "css": "styles.0c11288ee2.css",
     "js": "app.b71ab03385.js",
     "privacy": "privacy.623dab795a.js",
+    "auth": "auth-demo.d661f16243.js",
     "consentSettings": {
       "available": {
         "functional": true,
