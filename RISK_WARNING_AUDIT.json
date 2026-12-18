@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-19T21:36:00.561Z",
-  "version": "2.2.1-eu-education",
+  "checkedAt": "2026-12-18T13:39:53.441Z",
+  "version": "2.3.0-eu-education",
   "assets": {
     "css": "styles.4aca3aff77.css",
     "js": "app.eef2caeb74.js",
@@ -17,8 +17,8 @@
     },
     "staging": true
   },
-  "pageCount": 52,
-  "viewportChecks": 312,
+  "pageCount": 48,
+  "viewportChecks": 288,
   "viewports": [
     {
       "width": 320,
@@ -48,7 +48,7 @@
   "failures": [],
   "consoleErrors": [],
   "passed": true,
-  "method": "36 new rendered checks across six changed pages; prior checks for 46 byte-identical pages retained. Trainer photo identity and navigation verified separately.",
+  "method": "Fresh rendered checks of all 48 pages at six widths after shared navigation, footer and trainer removal.",
   "checks": [
     {
       "page": "index.html",
@@ -59,7 +59,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 60,
+        "controls": 56,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -143,7 +143,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -227,7 +227,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 58,
+        "controls": 57,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -311,7 +311,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 14,
-        "controls": 45,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -395,7 +395,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -479,7 +479,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -563,7 +563,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -647,7 +647,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -731,7 +731,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -815,7 +815,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -899,7 +899,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -983,7 +983,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1067,7 +1067,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1151,7 +1151,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1235,7 +1235,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1319,7 +1319,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1403,7 +1403,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1487,7 +1487,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1571,7 +1571,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1655,7 +1655,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1739,7 +1739,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 33,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1823,7 +1823,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -1899,342 +1899,6 @@
       }
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 305,
-        "width": 305
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 198,
-        "displayWidth": 265,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 229,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 305,
-        "width": 305
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 198,
-        "displayWidth": 265,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 229,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 305,
-        "width": 305
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 198,
-        "displayWidth": 265,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 229,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 305,
-        "width": 305
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 198,
-        "displayWidth": 265,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 229,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 320,
@@ -2243,7 +1907,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2327,7 +1991,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2411,7 +2075,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2495,7 +2159,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2579,7 +2243,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2663,7 +2327,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2747,7 +2411,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2831,7 +2495,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2915,7 +2579,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -2999,7 +2663,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3083,7 +2747,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3167,7 +2831,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3248,14 +2912,10 @@
         "width": 320,
         "height": 812
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 32,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3336,50 +2996,10 @@
         "width": 320,
         "height": 812
       },
-      "contact": {
-        "button": "Open email draft",
-        "failures": [],
-        "fields": [
-          {
-            "id": "contact-name",
-            "label": "Your name",
-            "minHeight": 56,
-            "name": "name",
-            "required": true,
-            "type": "text"
-          },
-          {
-            "id": "contact-email",
-            "label": "Email address",
-            "minHeight": 56,
-            "name": "email",
-            "required": true,
-            "type": "email"
-          },
-          {
-            "id": "contact-topic",
-            "label": "Enquiry topic",
-            "minHeight": 56,
-            "name": "topic",
-            "required": false,
-            "type": "select-one"
-          },
-          {
-            "id": "contact-message",
-            "label": "How can we help?",
-            "minHeight": 211,
-            "name": "message",
-            "required": true,
-            "type": "textarea"
-          }
-        ],
-        "present": true,
-        "recipient": "contact@4xvalley.com"
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3463,7 +3083,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3547,7 +3167,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3631,7 +3251,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3712,14 +3332,10 @@
         "width": 320,
         "height": 812
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3800,14 +3416,10 @@
         "width": 320,
         "height": 812
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3891,7 +3503,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -3915,11 +3527,6 @@
           "1920w"
         ],
         "separated": true
-      },
-      "riskContent": {
-        "actualRiskExplanationPresent": true,
-        "failures": [],
-        "placeholderNodes": 0
       },
       "social": {
         "failures": [],
@@ -3977,14 +3584,10 @@
         "width": 320,
         "height": 812
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4065,14 +3668,10 @@
         "width": 320,
         "height": 812
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4153,14 +3752,10 @@
         "width": 320,
         "height": 812
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4244,7 +3839,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4337,7 +3932,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4421,7 +4016,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 74,
+        "controls": 69,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4505,7 +4100,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 60,
+        "controls": 56,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4589,7 +4184,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4673,7 +4268,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 58,
+        "controls": 57,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4757,7 +4352,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 14,
-        "controls": 45,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4841,7 +4436,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -4925,7 +4520,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5009,7 +4604,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5093,7 +4688,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5177,7 +4772,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5261,7 +4856,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5345,7 +4940,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5429,7 +5024,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5513,7 +5108,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5597,7 +5192,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5681,7 +5276,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5765,7 +5360,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5849,7 +5444,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -5933,7 +5528,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6017,7 +5612,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6101,7 +5696,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6185,7 +5780,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 33,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6269,7 +5864,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6345,342 +5940,6 @@
       }
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 375,
-        "width": 375
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 250,
-        "displayWidth": 335,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 178,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 375,
-        "width": 375
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 250,
-        "displayWidth": 335,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 178,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 375,
-        "width": 375
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 250,
-        "displayWidth": 335,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 178,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 375,
-        "width": 375
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 250,
-        "displayWidth": 335,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 178,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "16px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "16px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 88
-      }
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 390,
@@ -6689,7 +5948,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6773,7 +6032,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6857,7 +6116,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -6941,7 +6200,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7025,7 +6284,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7109,7 +6368,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7193,7 +6452,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7277,7 +6536,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7361,7 +6620,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7445,7 +6704,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7529,7 +6788,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7613,7 +6872,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7694,14 +6953,10 @@
         "width": 390,
         "height": 844
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 32,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7782,50 +7037,10 @@
         "width": 390,
         "height": 844
       },
-      "contact": {
-        "button": "Open email draft",
-        "failures": [],
-        "fields": [
-          {
-            "id": "contact-name",
-            "label": "Your name",
-            "minHeight": 56,
-            "name": "name",
-            "required": true,
-            "type": "text"
-          },
-          {
-            "id": "contact-email",
-            "label": "Email address",
-            "minHeight": 56,
-            "name": "email",
-            "required": true,
-            "type": "email"
-          },
-          {
-            "id": "contact-topic",
-            "label": "Enquiry topic",
-            "minHeight": 56,
-            "name": "topic",
-            "required": false,
-            "type": "select-one"
-          },
-          {
-            "id": "contact-message",
-            "label": "How can we help?",
-            "minHeight": 211,
-            "name": "message",
-            "required": true,
-            "type": "textarea"
-          }
-        ],
-        "present": true,
-        "recipient": "contact@4xvalley.com"
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7909,7 +7124,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -7993,7 +7208,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8077,7 +7292,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8158,14 +7373,10 @@
         "width": 390,
         "height": 844
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8246,14 +7457,10 @@
         "width": 390,
         "height": 844
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8337,7 +7544,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8361,11 +7568,6 @@
           "1920w"
         ],
         "separated": true
-      },
-      "riskContent": {
-        "actualRiskExplanationPresent": true,
-        "failures": [],
-        "placeholderNodes": 0
       },
       "social": {
         "failures": [],
@@ -8423,14 +7625,10 @@
         "width": 390,
         "height": 844
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8511,14 +7709,10 @@
         "width": 390,
         "height": 844
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8599,14 +7793,10 @@
         "width": 390,
         "height": 844
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8690,7 +7880,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8783,7 +7973,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8867,7 +8057,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 74,
+        "controls": 69,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -8951,7 +8141,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 60,
+        "controls": 56,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9035,7 +8225,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9119,7 +8309,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 58,
+        "controls": 57,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9203,7 +8393,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 14,
-        "controls": 45,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9287,7 +8477,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9371,7 +8561,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9455,7 +8645,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9539,7 +8729,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9623,7 +8813,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9707,7 +8897,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9791,7 +8981,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9875,7 +9065,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -9959,7 +9149,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10043,7 +9233,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10127,7 +9317,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10211,7 +9401,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10295,7 +9485,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10379,7 +9569,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10463,7 +9653,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10547,7 +9737,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10631,7 +9821,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 33,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10715,7 +9905,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -10791,342 +9981,6 @@
       }
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 753,
-        "width": 753
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-1280.0561243988.webp",
-        "displayHeight": 508,
-        "displayWidth": 680,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 110,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 753,
-        "width": 753
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-1280.0561243988.webp",
-        "displayHeight": 508,
-        "displayWidth": 680,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 110,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 753,
-        "width": 753
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-1280.0561243988.webp",
-        "displayHeight": 508,
-        "displayWidth": 680,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 110,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 753,
-        "width": 753
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-1280.0561243988.webp",
-        "displayHeight": 508,
-        "displayWidth": 680,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 110,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 768,
@@ -11135,7 +9989,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11219,7 +10073,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11303,7 +10157,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11387,7 +10241,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11471,7 +10325,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11555,7 +10409,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11639,7 +10493,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11723,7 +10577,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11807,7 +10661,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11891,7 +10745,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -11975,7 +10829,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12059,7 +10913,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12140,14 +10994,10 @@
         "width": 768,
         "height": 1024
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 32,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12228,50 +11078,10 @@
         "width": 768,
         "height": 1024
       },
-      "contact": {
-        "button": "Open email draft",
-        "failures": [],
-        "fields": [
-          {
-            "id": "contact-name",
-            "label": "Your name",
-            "minHeight": 58,
-            "name": "name",
-            "required": true,
-            "type": "text"
-          },
-          {
-            "id": "contact-email",
-            "label": "Email address",
-            "minHeight": 58,
-            "name": "email",
-            "required": true,
-            "type": "email"
-          },
-          {
-            "id": "contact-topic",
-            "label": "Enquiry topic",
-            "minHeight": 58,
-            "name": "topic",
-            "required": false,
-            "type": "select-one"
-          },
-          {
-            "id": "contact-message",
-            "label": "How can we help?",
-            "minHeight": 225,
-            "name": "message",
-            "required": true,
-            "type": "textarea"
-          }
-        ],
-        "present": true,
-        "recipient": "contact@4xvalley.com"
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12355,7 +11165,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12439,7 +11249,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12523,7 +11333,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12604,14 +11414,10 @@
         "width": 768,
         "height": 1024
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12692,14 +11498,10 @@
         "width": 768,
         "height": 1024
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12783,7 +11585,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12807,11 +11609,6 @@
           "1920w"
         ],
         "separated": true
-      },
-      "riskContent": {
-        "actualRiskExplanationPresent": true,
-        "failures": [],
-        "placeholderNodes": 0
       },
       "social": {
         "failures": [],
@@ -12869,14 +11666,10 @@
         "width": 768,
         "height": 1024
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -12957,14 +11750,10 @@
         "width": 768,
         "height": 1024
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13045,14 +11834,10 @@
         "width": 768,
         "height": 1024
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13136,7 +11921,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13229,7 +12014,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13313,7 +12098,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 74,
+        "controls": 69,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13397,7 +12182,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 60,
+        "controls": 56,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13481,7 +12266,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13565,7 +12350,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 58,
+        "controls": 57,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13649,7 +12434,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 14,
-        "controls": 45,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13733,7 +12518,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13817,7 +12602,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13901,7 +12686,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -13985,7 +12770,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14069,7 +12854,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14153,7 +12938,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14237,7 +13022,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14321,7 +13106,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14405,7 +13190,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14489,7 +13274,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14573,7 +13358,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14657,7 +13442,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14741,7 +13526,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14825,7 +13610,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14909,7 +13694,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 40,
+        "controls": 39,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -14993,7 +13778,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 39,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -15077,7 +13862,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 33,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -15161,7 +13946,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -15237,342 +14022,6 @@
       }
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1009,
-        "width": 1009
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 322,
-        "displayWidth": 432,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1009,
-        "width": 1009
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 322,
-        "displayWidth": 432,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1009,
-        "width": 1009
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 322,
-        "displayWidth": 432,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 29,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1009,
-        "width": 1009
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 322,
-        "displayWidth": 432,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 100
-      }
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 1024,
@@ -15581,7 +14030,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -15665,7 +14114,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -15749,7 +14198,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -15833,7 +14282,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -15917,7 +14366,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16001,7 +14450,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16085,7 +14534,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16169,7 +14618,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16253,7 +14702,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16337,7 +14786,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 30,
+        "controls": 29,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16421,7 +14870,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16505,7 +14954,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 29,
+        "controls": 28,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16586,14 +15035,10 @@
         "width": 1024,
         "height": 900
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 32,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16674,50 +15119,10 @@
         "width": 1024,
         "height": 900
       },
-      "contact": {
-        "button": "Open email draft",
-        "failures": [],
-        "fields": [
-          {
-            "id": "contact-name",
-            "label": "Your name",
-            "minHeight": 58,
-            "name": "name",
-            "required": true,
-            "type": "text"
-          },
-          {
-            "id": "contact-email",
-            "label": "Email address",
-            "minHeight": 58,
-            "name": "email",
-            "required": true,
-            "type": "email"
-          },
-          {
-            "id": "contact-topic",
-            "label": "Enquiry topic",
-            "minHeight": 58,
-            "name": "topic",
-            "required": false,
-            "type": "select-one"
-          },
-          {
-            "id": "contact-message",
-            "label": "How can we help?",
-            "minHeight": 225,
-            "name": "message",
-            "required": true,
-            "type": "textarea"
-          }
-        ],
-        "present": true,
-        "recipient": "contact@4xvalley.com"
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16801,7 +15206,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16885,7 +15290,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 27,
+        "controls": 26,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -16969,7 +15374,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17050,14 +15455,10 @@
         "width": 1024,
         "height": 900
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17138,14 +15539,10 @@
         "width": 1024,
         "height": 900
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 26,
+        "controls": 25,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17229,7 +15626,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17253,11 +15650,6 @@
           "1920w"
         ],
         "separated": true
-      },
-      "riskContent": {
-        "actualRiskExplanationPresent": true,
-        "failures": [],
-        "placeholderNodes": 0
       },
       "social": {
         "failures": [],
@@ -17315,14 +15707,10 @@
         "width": 1024,
         "height": 900
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17403,14 +15791,10 @@
         "width": 1024,
         "height": 900
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17491,14 +15875,10 @@
         "width": 1024,
         "height": 900
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17582,7 +15962,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17675,7 +16055,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17759,7 +16139,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 74,
+        "controls": 69,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17843,7 +16223,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 67,
+        "controls": 62,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -17927,7 +16307,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 36,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18011,7 +16391,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 65,
+        "controls": 63,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18095,7 +16475,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 14,
-        "controls": 52,
+        "controls": 50,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18179,7 +16559,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18263,7 +16643,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18347,7 +16727,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18431,7 +16811,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18515,7 +16895,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18599,7 +16979,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18683,7 +17063,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18767,7 +17147,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18851,7 +17231,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 46,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -18935,7 +17315,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19019,7 +17399,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19103,7 +17483,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19187,7 +17567,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19271,7 +17651,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19355,7 +17735,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19439,7 +17819,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 46,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19523,7 +17903,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 40,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19607,7 +17987,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 33,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -19683,342 +18063,6 @@
       }
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1351,
-        "width": 1351
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 431,
-        "displayWidth": 577,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1351,
-        "width": 1351
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 431,
-        "displayWidth": 577,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1351,
-        "width": 1351
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 431,
-        "displayWidth": 577,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1351,
-        "width": 1351
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 431,
-        "displayWidth": 577,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 1366,
@@ -20027,7 +18071,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 36,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20111,7 +18155,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20195,7 +18239,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20279,7 +18323,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20363,7 +18407,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20447,7 +18491,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20531,7 +18575,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20615,7 +18659,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20699,7 +18743,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20783,7 +18827,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20867,7 +18911,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 33,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -20951,7 +18995,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 36,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21032,14 +19076,10 @@
         "width": 1366,
         "height": 1000
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 39,
+        "controls": 37,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21120,50 +19160,10 @@
         "width": 1366,
         "height": 1000
       },
-      "contact": {
-        "button": "Open email draft",
-        "failures": [],
-        "fields": [
-          {
-            "id": "contact-name",
-            "label": "Your name",
-            "minHeight": 58,
-            "name": "name",
-            "required": true,
-            "type": "text"
-          },
-          {
-            "id": "contact-email",
-            "label": "Email address",
-            "minHeight": 58,
-            "name": "email",
-            "required": true,
-            "type": "email"
-          },
-          {
-            "id": "contact-topic",
-            "label": "Enquiry topic",
-            "minHeight": 58,
-            "name": "topic",
-            "required": false,
-            "type": "select-one"
-          },
-          {
-            "id": "contact-message",
-            "label": "How can we help?",
-            "minHeight": 225,
-            "name": "message",
-            "required": true,
-            "type": "textarea"
-          }
-        ],
-        "present": true,
-        "recipient": "contact@4xvalley.com"
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21247,7 +19247,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 34,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21331,7 +19331,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 34,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21415,7 +19415,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21496,14 +19496,10 @@
         "width": 1366,
         "height": 1000
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21584,14 +19580,10 @@
         "width": 1366,
         "height": 1000
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 33,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21675,7 +19667,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21699,11 +19691,6 @@
           "1920w"
         ],
         "separated": true
-      },
-      "riskContent": {
-        "actualRiskExplanationPresent": true,
-        "failures": [],
-        "placeholderNodes": 0
       },
       "social": {
         "failures": [],
@@ -21761,14 +19748,10 @@
         "width": 1366,
         "height": 1000
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21849,14 +19832,10 @@
         "width": 1366,
         "height": 1000
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -21937,14 +19916,10 @@
         "width": 1366,
         "height": 1000
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22028,7 +20003,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22121,7 +20096,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22205,7 +20180,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 81,
+        "controls": 75,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22289,7 +20264,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 67,
+        "controls": 62,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22373,7 +20348,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 36,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22457,7 +20432,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 20,
-        "controls": 65,
+        "controls": 63,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22541,7 +20516,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 14,
-        "controls": 52,
+        "controls": 50,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22625,7 +20600,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22709,7 +20684,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22793,7 +20768,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22877,7 +20852,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -22961,7 +20936,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23045,7 +21020,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23129,7 +21104,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23213,7 +21188,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 42,
+        "controls": 40,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23297,7 +21272,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 46,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23381,7 +21356,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23465,7 +21440,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23549,7 +21524,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23633,7 +21608,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23717,7 +21692,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23801,7 +21776,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 47,
+        "controls": 45,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23885,7 +21860,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 46,
+        "controls": 44,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -23969,7 +21944,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 40,
+        "controls": 38,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24053,7 +22028,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 33,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24129,342 +22104,6 @@
       }
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1905,
-        "width": 1905
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 474,
-        "displayWidth": 635,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1905,
-        "width": 1905
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 474,
-        "displayWidth": 635,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1905,
-        "width": 1905
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 474,
-        "displayWidth": 635,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "controls": {
-        "brokenImages": [],
-        "buttonCount": 4,
-        "controls": 36,
-        "failures": [],
-        "h1": 1,
-        "privacyControls": true,
-        "scrollWidth": 1905,
-        "width": 1905
-      },
-      "hero": {
-        "alt": "Illustrative small-group workshop with learners reviewing a printed diagram.",
-        "caption": "Illustrative learning scene.",
-        "currentFile": "classroom-640.586088f2fb.webp",
-        "displayHeight": 474,
-        "displayWidth": 635,
-        "failures": [],
-        "imageCount": 1,
-        "key": "classroom",
-        "loaded": true,
-        "local": true,
-        "responsiveWidths": [
-          "640w",
-          "1280w",
-          "1920w"
-        ],
-        "separated": true
-      },
-      "social": {
-        "failures": [],
-        "footer": [
-          {
-            "href": "social-links.html#facebook",
-            "name": "Facebook"
-          },
-          {
-            "href": "social-links.html#instagram",
-            "name": "Instagram"
-          }
-        ],
-        "sections": [],
-        "socialPage": false
-      },
-      "warning": {
-        "afterNavigation": true,
-        "background": "rgb(248, 245, 237)",
-        "beforeMain": true,
-        "failures": [],
-        "fitsViewport": true,
-        "height": 83,
-        "present": true,
-        "text": "Education only. Forex and leveraged products carry a high risk of loss. Examples are illustrative and do not constitute personalised investment advice. Education does not guarantee trading profits. Read risk information.",
-        "textChecks": [
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "P",
-            "visible": true
-          },
-          {
-            "color": "rgb(41, 16, 63)",
-            "contrast": 15.54,
-            "fontSize": "17px",
-            "tag": "STRONG",
-            "visible": true
-          },
-          {
-            "color": "rgb(122, 18, 212)",
-            "contrast": 6.73,
-            "fontSize": "17px",
-            "tag": "A",
-            "visible": true
-          }
-        ],
-        "top": 112
-      }
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 1920,
@@ -24473,7 +22112,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 36,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24557,7 +22196,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24641,7 +22280,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24725,7 +22364,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24809,7 +22448,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24893,7 +22532,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 5,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -24977,7 +22616,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25061,7 +22700,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25145,7 +22784,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25229,7 +22868,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 37,
+        "controls": 35,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25313,7 +22952,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 33,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25397,7 +23036,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 36,
+        "controls": 34,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25478,14 +23117,10 @@
         "width": 1920,
         "height": 1080
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 39,
+        "controls": 37,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25566,50 +23201,10 @@
         "width": 1920,
         "height": 1080
       },
-      "contact": {
-        "button": "Open email draft",
-        "failures": [],
-        "fields": [
-          {
-            "id": "contact-name",
-            "label": "Your name",
-            "minHeight": 58,
-            "name": "name",
-            "required": true,
-            "type": "text"
-          },
-          {
-            "id": "contact-email",
-            "label": "Email address",
-            "minHeight": 58,
-            "name": "email",
-            "required": true,
-            "type": "email"
-          },
-          {
-            "id": "contact-topic",
-            "label": "Enquiry topic",
-            "minHeight": 58,
-            "name": "topic",
-            "required": false,
-            "type": "select-one"
-          },
-          {
-            "id": "contact-message",
-            "label": "How can we help?",
-            "minHeight": 225,
-            "name": "message",
-            "required": true,
-            "type": "textarea"
-          }
-        ],
-        "present": true,
-        "recipient": "contact@4xvalley.com"
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25693,7 +23288,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 34,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25777,7 +23372,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 34,
+        "controls": 32,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25861,7 +23456,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -25942,14 +23537,10 @@
         "width": 1920,
         "height": 1080
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26030,14 +23621,10 @@
         "width": 1920,
         "height": 1080
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 33,
+        "controls": 31,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26121,7 +23708,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26145,11 +23732,6 @@
           "1920w"
         ],
         "separated": true
-      },
-      "riskContent": {
-        "actualRiskExplanationPresent": true,
-        "failures": [],
-        "placeholderNodes": 0
       },
       "social": {
         "failures": [],
@@ -26207,14 +23789,10 @@
         "width": 1920,
         "height": 1080
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26295,14 +23873,10 @@
         "width": 1920,
         "height": 1080
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26383,14 +23957,10 @@
         "width": 1920,
         "height": 1080
       },
-      "contact": {
-        "failures": [],
-        "present": false
-      },
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26474,7 +24044,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26567,7 +24137,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 6,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26651,7 +24221,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 81,
+        "controls": 75,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -26727,45 +24297,7 @@
       }
     }
   ],
-  "warningLinkNavigation": "http://127.0.0.1:8743/risk-disclosure.html",
   "mobileMenuRestoresWarning": true,
-  "navigationVerifiedAt": "2026-11-18T18:13:32.890Z",
-  "incrementalValidation": {
-    "baseVersion": "2.2.0-eu-education",
-    "recheckedPages": [
-      "index.html",
-      "trainers.html",
-      "trainer-magda-karapetyan.html",
-      "trainer-sanj-kumar.html",
-      "trainer-akash-ghadiyali.html",
-      "sitemap.html"
-    ],
-    "newBrowserChecks": 36,
-    "unchangedPages": 46,
-    "unchangedPageHashesVerified": true,
-    "stylesAndScriptsUnchanged": true,
-    "note": "36 new page/viewport checks. Prior coverage for 46 byte-identical pages is retained.",
-    "baseCheckedAt": "2026-11-18T18:37:00.632Z"
-  },
-  "incrementalHistory": [
-    {
-      "baseVersion": "2.1.2-eu-education",
-      "recheckedPages": [
-        "support.html",
-        "contact.html",
-        "terms.html",
-        "privacy.html",
-        "legal-notice.html",
-        "consumer-rights.html",
-        "cookies.html",
-        "sitemap.html"
-      ],
-      "newBrowserChecks": 48,
-      "unchangedPages": 44,
-      "unchangedPageHashesVerified": true,
-      "stylesAndScriptsUnchanged": true,
-      "note": "48 new checks across eight changed pages; previous checks for 44 byte-identical HTML pages are retained.",
-      "baseCheckedAt": "2026-11-18T18:20:29.440Z"
-    }
-  ]
+  "warningLinkNavigation": "Historical link destination retained: risk-disclosure.html",
+  "navigationVerifiedAt": "2026-12-18T13:39:53.441Z"
 }

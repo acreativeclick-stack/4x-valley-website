@@ -1,5 +1,5 @@
 4X VALLEY — EU EDUCATION WEBSITE HANDOFF
-Version 2.2.1 | 19 November 2026
+Version 2.3.0
 
 STATUS: READY FOR PRIVATE TECHNICAL REVIEW / HOSTING SETUP
 NOT CLEARED FOR PUBLIC EU LAUNCH WHILE OWNER DETAILS / REVIEWS ARE PENDING.
@@ -9,13 +9,13 @@ placeholders. This supersedes the previous broker/membership promotion build.
 Use this version of the package. The online design prototype is an older draft.
 
 DELIVERABLE
-52 responsive static HTML pages, local brand logo, font, icons, portraits and
+48 responsive static HTML pages, local brand logo, font, icons and
 an original SVG teaching visual. No npm dependencies or production Node server.
 Upload ONLY the CONTENTS of public/ as a static site. Keep source, test reports,
 configuration and this handoff outside the public document root.
 
 The pages include the full catalogue, 3 programs, 5 public topic guides,
-8 recording-information pages, people, software references, access information,
+8 recording-information pages, software references, access information,
 support/contact, favorites, sitemap, 404 and 6 legal/privacy information pages.
 The former IB route is a noindex retired stub and redirects to About when
 redirect rules are applied. It is deliberately absent from navigation/sitemaps.
@@ -106,7 +106,6 @@ Fill the operator/contact details and approved legal fragments in src/legal/:
 terms.html, privacy.html, risk.html, notice.html, consumer.html.
 Set the corresponding legalApproved flags only after the text is approved.
 Complete operator, actual curriculum and target-country requirements reviews.
-Review rights/permission for trainer portraits and confirm profile identities.
 Review hosting logs, processors, retention and transfers; no identity is guessed.
 Rebuild, rerun tests, then run:
   npm run check:release
@@ -124,15 +123,16 @@ privacy controls and staging checks. CONSENT_TEST_REPORT.json: consent engine,
 expiry, blocked storage and Meta loader tested with simulated network only.
 BROWSER_QA.json: earlier 17 November responsive/UI/storage checks and limits.
 CONTROL_VISIBILITY_AUDIT.json: 2.0.1 text visibility regression checks for all
-52 pages, plus expanded menus and privacy preferences.
-RISK_WARNING_AUDIT.json: current 2.2.1 coverage of the warning, page layout and
+52-page historical snapshot, including menus and privacy preferences.
+Current 48-page default control checks are in RISK_WARNING_AUDIT.json.
+RISK_WARNING_AUDIT.json: current 2.3.0 coverage of the warning, page layout and
 default control visibility at six viewport widths on every page.
 HERO_IMAGE_AUDIT.json: current hero-image loading, responsive sizes and placement.
 HERO_IMAGE_PROVENANCE.json: Magnific creations, page mapping and credit costs.
 SOCIAL_LINKS_AUDIT.json: Facebook/Instagram page sections and shared footer links.
 RISK_PAGE_AUDIT.json: draft-panel removal on the Risk information page.
-Changed pages are rechecked at six widths. Unchanged pages retain prior browser
-checks after SHA-256 byte-identity checks; audit records identify the baseline.
+All 48 current pages were rechecked at six widths. Historical form-content and
+native-validation evidence is explicitly identified in the corresponding reports.
 review-previews/: current desktop/mobile screenshots. FILE_MANIFEST.sha256:
 per-file integrity. ZIP verification/checksums accompany the archives.
 
@@ -166,8 +166,8 @@ scene; inner pages place the image beside the text and stack it below on mobile.
 Images use local, content-hashed WebP files at 640, 1280 and 1920 pixels wide.
 No image depends on Magnific or another remote service when the site runs.
 Generated people and interfaces are illustrative, not named staff or actual
-platform screenshots. Existing trainer portraits and software reference links
-remain in their respective content sections. Synthetic diagrams in photographs
+platform screenshots. Software references remain in their content sections.
+Synthetic diagrams in photographs
 are decorative; the separate candle lesson remains the teaching diagram.
 Full-resolution PNG masters are saved beside this project in
 ../generated-hero-masters/ and retained in the Magnific 4X Valley project.
@@ -183,8 +183,8 @@ CONTACT_FORM_TEST_REPORT.json covers validation and exact draft content using
 a simulated DOM with intercepted mailto navigation; no real email was sent.
 CONTACT_FORM_AUDIT.json records the actual rendered form and native validation.
 
-TRAINER UPDATE — VERSION 2.2.1
-Junned replaces Akash in the displayed trainer names and portraits. The owner
-supplied the new photo, and its PNG bytes are preserved. The previous profile
-filename is retained for saved-link compatibility; the profile displays Junned.
-TRAINER_UPDATE_AUDIT.json records image identity, visible names and layout checks.
+
+TRAINER REMOVAL — VERSION 2.3.0
+Removed the trainer section, directory, three profiles, portraits and all trainer
+navigation/footer links. Retired URLs redirect to courses.html through _redirects.
+TRAINER_REMOVAL_AUDIT.json records all 48 pages at six widths (288 checks).

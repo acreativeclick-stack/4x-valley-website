@@ -9,8 +9,6 @@ export const pageHeroImages={
  'topic-trading-basics.html':'study','topic-technical-analysis.html':'chart',
  'topic-fundamental-analysis.html':'research','topic-risk-management.html':'risk',
  'topic-trading-strategies.html':'risk','trading.html':'chart','markets.html':'research',
- 'trainers.html':'classroom','trainer-magda-karapetyan.html':'classroom',
- 'trainer-sanj-kumar.html':'classroom','trainer-akash-ghadiyali.html':'classroom',
  'membership.html':'library','membership-monthly.html':'library','membership-yearly.html':'library',
  'sign-in.html':'privacy','register.html':'study','forgot-password.html':'privacy',
  'platforms.html':'devices','platform-desktop.html':'devices','platform-ios.html':'devices','platform-android.html':'devices',

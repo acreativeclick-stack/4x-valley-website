@@ -1,5 +1,5 @@
 export const programs = [
- {id:'forex-mystery-hub',name:'Forex Mystery Hub',file:'course-forex-mystery-hub.html',art:'currency',label:'Explore forex',intro:'A featured program in the 4X Valley education library.',paragraph:'Make time to explore the language of forex and the questions behind a currency chart. Forex Mystery Hub is one of the featured programs listed in the 4X Valley library. Member content is paused pending review.',prompts:['What does a currency pair tell you?','How is a price quoted?','Which ideas would you like to explore with a trainer?']},
+ {id:'forex-mystery-hub',name:'Forex Mystery Hub',file:'course-forex-mystery-hub.html',art:'currency',label:'Explore forex',intro:'A featured program in the 4X Valley education library.',paragraph:'Make time to explore the language of forex and the questions behind a currency chart. Forex Mystery Hub is one of the featured programs listed in the 4X Valley library. Member content is paused pending review.',prompts:['What does a currency pair tell you?','How is a price quoted?','Which ideas would you like to explore further?']},
  {id:'tradessmart-fx',name:'TradesSmart FX',file:'course-tradessmart-fx.html',art:'candles',label:'A closer look',intro:'Explore another starting point in the 4X Valley library.',paragraph:'TradesSmart FX is a featured 4X Valley program. Its member curriculum must be reviewed before access is enabled. Start with the general topic guides available on this website.',prompts:['What are you noticing on a chart?','Which terms need a closer look?','What question will you bring to the next Q&A?']},
  {id:'forex-success-path',name:'Forex Learning Path',file:'course-forex-success-path.html',art:'path',label:'Step by step',intro:'Keep your learning moving, one step at a time.',paragraph:'Forex Learning Path is the neutral catalogue title used for the previously named program. Its member curriculum must be reviewed before access is enabled.',prompts:['What have you learned so far?','Which example would you like to revisit?','What is the next concept you want to understand?']}
 ];
@@ -12,12 +12,6 @@ export const topics = [
  {id:'trading-strategies',name:'Trading strategies',intro:'Examine an approach, then question its assumptions.',body:'A trading approach combines assumptions, conditions and decisions. In education, the useful starting point is understanding what an example is trying to show and where its limits are.',sections:[['Define the example','Identify the instrument, timeframe, information and conditions being discussed.'],['Ask what could change','Market conditions, execution and costs can change the outcome of an approach. An example does not establish future performance.'],['Use the conversation','Examine the assumptions, costs and limits of an example rather than treating it as a prediction.']]}
 ];
 
-export const trainers = [
- {id:'magda-karapetyan',name:'Magda Karapetyan',image:'magda-karapetyan.png'},
- {id:'sanj-kumar',name:'Sanj Kumar',image:'sanj-kumar.png'},
- // Keep the existing route id so saved profile links continue to resolve.
- {id:'akash-ghadiyali',name:'Junned',image:'junned.png'}
-];
 
 export const lessons = [
  ...Array.from({length:5},(_,i)=>({id:2+i,part:2,recording:i+1})),
@@ -33,4 +27,4 @@ export const platforms = [
 ];
 
 export const faqs = [];
-export const sourceReferences = [{url:'https://4xvalley.com/',usedFor:'Original program catalogue, recording names and trainer identities/portraits. Promotional claims, prices, broker links and credit incentives excluded from the EU education website.'}];
+export const sourceReferences = [{url:'https://4xvalley.com/',usedFor:'Original program catalogue, recording names. Promotional claims, prices, broker links and credit incentives excluded from the EU education website.'}];

@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checkedAt": "2026-11-18T18:31:55.747Z",
+  "checkedAt": "2026-12-18T13:40:10.724Z",
   "tests": 13,
   "cases": [
     "No stored choice grants nothing; legacy functional data is deleted without reading it",

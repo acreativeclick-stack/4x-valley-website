@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-18T18:20:29.440Z",
-  "version": "2.2.1-eu-education",
+  "checkedAt": "2026-12-18T13:39:53.441Z",
+  "version": "2.3.0-eu-education",
   "assets": {
     "css": "styles.4aca3aff77.css",
     "js": "app.eef2caeb74.js",
@@ -29,7 +29,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -118,7 +118,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -207,7 +207,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -296,7 +296,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 25,
+        "controls": 24,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -385,7 +385,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -474,7 +474,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 3,
-        "controls": 32,
+        "controls": 30,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -630,5 +630,13 @@
     "htmlSha256": "1ceae2a393e49d0be1669cd7c11fd054c0e39f25b50b59a3fd7fbfcb8af9c444",
     "htmlStylesAndScriptsUnchanged": true,
     "note": "Historical native checks retained. This page was not retested in the trainer-only revision."
-  }
+  },
+  "bodyVerification": {
+    "sha256": "c5453e7d19c9eacc468e03ab100036f3bf7e4182d4888ef9de48ad4432ffacbb",
+    "matchesPreviousVersion": "2.2.1-eu-education",
+    "verifiedAt": "2026-12-18T13:39:53.441Z"
+  },
+  "historicalContentAndNativeChecksAt": "2026-11-18T18:20:29.440Z",
+  "method": "Six fresh layout checks. Main content is byte-identical; prior native/content checks retained with their original date.",
+  "changedPageViewportChecks": 288
 }

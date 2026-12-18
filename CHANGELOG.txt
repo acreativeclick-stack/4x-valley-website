@@ -1,3 +1,7 @@
+2.3.0
+Removed trainer sections, profiles, portraits and shared links from every page.
+Retired profile URLs redirect to the course library.
+
 2.2.1 — 19 November 2026
 Replaced Akash's displayed name and portrait with Junned and the supplied photo
 across the homepage, trainer listing and profile. Existing profile links remain.

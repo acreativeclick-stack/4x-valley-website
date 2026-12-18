@@ -1,10 +1,10 @@
 {
   "name": "4X Valley",
-  "version": "2.2.1-eu-education",
-  "generatedAt": "2026-11-19T21:28:23.989Z",
+  "version": "2.3.0-eu-education",
+  "generatedAt": "2026-12-18T13:36:35.482Z",
   "mode": "eu-education-only",
   "origin": "https://4xvalley.com",
-  "pageCount": 52,
+  "pageCount": 48,
   "pages": [
     {
       "file": "index.html",
@@ -137,30 +137,6 @@
       "title": "Understand the market you are looking at.",
       "description": "A general educational overview of forex, metals, energies, stocks, indices and digital assets.",
       "group": "Learning"
-    },
-    {
-      "file": "trainers.html",
-      "title": "The people behind the lessons.",
-      "description": "Trainer profiles listed by 4X Valley: Magda Karapetyan, Sanj Kumar and Junned.",
-      "group": "People"
-    },
-    {
-      "file": "trainer-magda-karapetyan.html",
-      "title": "Magda Karapetyan",
-      "description": "Magda Karapetyan, listed as a trainer by 4X Valley.",
-      "group": "People"
-    },
-    {
-      "file": "trainer-sanj-kumar.html",
-      "title": "Sanj Kumar",
-      "description": "Sanj Kumar, listed as a trainer by 4X Valley.",
-      "group": "People"
-    },
-    {
-      "file": "trainer-akash-ghadiyali.html",
-      "title": "Junned",
-      "description": "Junned, listed as a trainer by 4X Valley.",
-      "group": "People"
     },
     {
       "file": "membership.html",
@@ -389,7 +365,7 @@
   "sources": [
     {
       "url": "https://4xvalley.com/",
-      "usedFor": "Original program catalogue, recording names and trainer identities/portraits. Promotional claims, prices, broker links and credit incentives excluded from the EU education website."
+      "usedFor": "Original program catalogue, recording names. Promotional claims, prices, broker links and credit incentives excluded from the EU education website."
     },
     {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002L0058-20091219",

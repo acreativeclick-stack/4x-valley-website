@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-18T18:37:00.632Z",
-  "version": "2.2.1-eu-education",
+  "checkedAt": "2026-12-18T13:39:53.441Z",
+  "version": "2.3.0-eu-education",
   "assets": {
     "css": "styles.4aca3aff77.css",
     "js": "app.eef2caeb74.js",
@@ -23,7 +23,7 @@
   "automaticWebsiteDelivery": false,
   "liveEmailSent": false,
   "viewportChecks": 6,
-  "changedPageViewportChecks": 48,
+  "changedPageViewportChecks": 288,
   "checks": [
     {
       "page": "contact.html",
@@ -74,7 +74,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -198,7 +198,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -322,7 +322,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -446,7 +446,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 28,
+        "controls": 27,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -570,7 +570,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -694,7 +694,7 @@
       "controls": {
         "brokenImages": [],
         "buttonCount": 4,
-        "controls": 35,
+        "controls": 33,
         "failures": [],
         "h1": 1,
         "privacyControls": true,
@@ -864,5 +864,12 @@
     "htmlSha256": "13834d22a467164850fa4c2b8d21f10635dfa221ce48fa68d43b29af89e4a8d6",
     "htmlStylesAndScriptsUnchanged": true,
     "note": "Historical native checks retained. This page was not retested in the trainer-only revision."
-  }
+  },
+  "bodyVerification": {
+    "sha256": "a16a2a37f9c066a4db1c77cacba97c6e398fb138be245eb65e65bc3f15417006",
+    "matchesPreviousVersion": "2.2.1-eu-education",
+    "verifiedAt": "2026-12-18T13:39:53.441Z"
+  },
+  "historicalContentAndNativeChecksAt": "2026-11-18T18:37:00.632Z",
+  "method": "Six fresh layout checks. Main content is byte-identical; prior native/content checks retained with their original date."
 }

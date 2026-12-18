@@ -1,0 +1,2680 @@
+{
+  "checkedAt": "2026-12-18T13:39:53.441Z",
+  "version": "2.3.0-eu-education",
+  "assets": {
+    "css": "styles.4aca3aff77.css",
+    "js": "app.eef2caeb74.js",
+    "privacy": "privacy.623dab795a.js",
+    "consentSettings": {
+      "available": {
+        "functional": true,
+        "analytics": false,
+        "marketing": false
+      },
+      "retentionDays": 180,
+      "metaPixelId": "",
+      "signature": "738409b721"
+    },
+    "staging": true
+  },
+  "pageCount": 48,
+  "viewportChecks": 288,
+  "viewports": [
+    {
+      "width": 320,
+      "height": 812
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900
+    },
+    {
+      "width": 1366,
+      "height": 1000
+    },
+    {
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [],
+  "passed": true,
+  "method": "Fresh rendered checks of all 48 pages at six widths after shared navigation, footer and trainer removal.",
+  "retiredPages": [
+    "trainers.html",
+    "trainer-magda-karapetyan.html",
+    "trainer-sanj-kumar.html",
+    "trainer-akash-ghadiyali.html"
+  ],
+  "removedPortraits": [
+    "magda-karapetyan.png",
+    "sanj-kumar.png",
+    "junned.png",
+    "akash-ghadiyali.png"
+  ],
+  "redirectDestination": "courses.html",
+  "menuCheck": {
+    "expanded": true,
+    "noTrainerLinks": true
+  },
+  "checks": [
+    {
+      "page": "index.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "about.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "courses.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "recorded-sessions.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-mystery-hub.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-tradessmart-fx.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-success-path.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-basics.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-technical-analysis.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-fundamental-analysis.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-risk-management.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-strategies.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r1.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r2.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r3.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r4.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r5.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r1.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r2.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r3.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "trading.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "markets.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-monthly.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-yearly.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sign-in.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "register.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "forgot-password.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platforms.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-desktop.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-ios.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-android.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "become-ib.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-trading.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "support.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "contact.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "careers.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "favorites.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "coming-soon.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "terms.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "privacy.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "risk-disclosure.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "legal-notice.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "consumer-rights.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "cookies.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-links.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "404.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sitemap.html",
+      "viewport": {
+        "width": 320,
+        "height": 812
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "index.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "about.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "courses.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "recorded-sessions.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-mystery-hub.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-tradessmart-fx.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-success-path.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-basics.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-technical-analysis.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-fundamental-analysis.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-risk-management.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-strategies.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r1.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r2.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r3.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r4.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r5.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r1.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r2.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r3.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "trading.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "markets.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-monthly.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-yearly.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sign-in.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "register.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "forgot-password.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platforms.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-desktop.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-ios.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-android.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "become-ib.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-trading.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "support.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "contact.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "careers.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "favorites.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "coming-soon.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "terms.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "privacy.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "risk-disclosure.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "legal-notice.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "consumer-rights.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "cookies.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-links.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "404.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sitemap.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "index.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "about.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "courses.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "recorded-sessions.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-mystery-hub.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-tradessmart-fx.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-success-path.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-basics.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-technical-analysis.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-fundamental-analysis.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-risk-management.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-strategies.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r1.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r2.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r3.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r4.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r5.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r1.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r2.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r3.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "trading.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "markets.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-monthly.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-yearly.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sign-in.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "register.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "forgot-password.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platforms.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-desktop.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-ios.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-android.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "become-ib.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-trading.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "support.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "contact.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "careers.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "favorites.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "coming-soon.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "terms.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "privacy.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "risk-disclosure.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "legal-notice.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "consumer-rights.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "cookies.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-links.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "404.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sitemap.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "index.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "about.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "courses.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "recorded-sessions.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-mystery-hub.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-tradessmart-fx.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-success-path.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-basics.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-technical-analysis.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-fundamental-analysis.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-risk-management.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-strategies.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r1.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r2.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r3.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r4.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r5.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r1.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r2.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r3.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "trading.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "markets.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-monthly.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-yearly.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sign-in.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "register.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "forgot-password.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platforms.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-desktop.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-ios.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-android.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "become-ib.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-trading.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "support.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "contact.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "careers.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "favorites.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "coming-soon.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "terms.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "privacy.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "risk-disclosure.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "legal-notice.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "consumer-rights.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "cookies.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-links.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "404.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sitemap.html",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "index.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "about.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "courses.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "recorded-sessions.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-mystery-hub.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-tradessmart-fx.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-success-path.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-basics.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-technical-analysis.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-fundamental-analysis.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-risk-management.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-strategies.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r1.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r2.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r3.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r4.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r5.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r1.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r2.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r3.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "trading.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "markets.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-monthly.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-yearly.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sign-in.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "register.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "forgot-password.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platforms.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-desktop.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-ios.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-android.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "become-ib.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-trading.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "support.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "contact.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "careers.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "favorites.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "coming-soon.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "terms.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "privacy.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "risk-disclosure.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "legal-notice.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "consumer-rights.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "cookies.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-links.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "404.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sitemap.html",
+      "viewport": {
+        "width": 1366,
+        "height": 1000
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "index.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "about.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "courses.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "recorded-sessions.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-mystery-hub.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-tradessmart-fx.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "course-forex-success-path.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-basics.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-technical-analysis.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-fundamental-analysis.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-risk-management.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "topic-trading-strategies.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r1.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r2.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r3.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r4.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-2-r5.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r1.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r2.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "lesson-juneed-part-3-r3.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "trading.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "markets.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-monthly.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "membership-yearly.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sign-in.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "register.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "forgot-password.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platforms.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-desktop.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-ios.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "platform-android.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "become-ib.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-trading.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "support.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "contact.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "careers.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "favorites.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "coming-soon.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "terms.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "privacy.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "risk-disclosure.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "legal-notice.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "consumer-rights.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "cookies.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "social-links.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "404.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    },
+    {
+      "page": "sitemap.html",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "failures": [],
+      "trainerElements": 0
+    }
+  ],
+  "baselineAssets": {
+    "css": "styles.4aca3aff77.css",
+    "js": "app.eef2caeb74.js",
+    "privacy": "privacy.623dab795a.js",
+    "consentSettings": {
+      "available": {
+        "functional": true,
+        "analytics": false,
+        "marketing": false
+      },
+      "retentionDays": 180,
+      "metaPixelId": "",
+      "signature": "738409b721"
+    },
+    "staging": true
+  },
+  "stylesAndScriptsUnchangedSince": "2.2.1-eu-education"
+}

@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-19T21:36:00.561Z",
-  "version": "2.2.1-eu-education",
+  "checkedAt": "2026-12-18T13:39:53.441Z",
+  "version": "2.3.0-eu-education",
   "assets": {
     "css": "styles.4aca3aff77.css",
     "js": "app.eef2caeb74.js",
@@ -17,8 +17,8 @@
     },
     "staging": true
   },
-  "pageCount": 52,
-  "viewportChecks": 312,
+  "pageCount": 48,
+  "viewportChecks": 288,
   "viewports": [
     {
       "width": 320,
@@ -48,6 +48,7 @@
   "failures": [],
   "consoleErrors": [],
   "passed": true,
+  "method": "Fresh rendered checks of all 48 pages at six widths after shared navigation, footer and trainer removal.",
   "checks": [
     {
       "page": "index.html",
@@ -490,86 +491,6 @@
       "socialPage": false
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 320,
-        "height": 812
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 320,
@@ -1520,86 +1441,6 @@
     },
     {
       "page": "markets.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 390,
-        "height": 844
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
       "viewport": {
         "width": 390,
         "height": 844
@@ -2588,86 +2429,6 @@
       "socialPage": false
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 768,
-        "height": 1024
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 768,
@@ -3618,86 +3379,6 @@
     },
     {
       "page": "markets.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 1024,
-        "height": 900
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
       "viewport": {
         "width": 1024,
         "height": 900
@@ -4686,86 +4367,6 @@
       "socialPage": false
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 1366,
-        "height": 1000
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 1366,
@@ -5735,86 +5336,6 @@
       "socialPage": false
     },
     {
-      "page": "trainers.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-magda-karapetyan.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-sanj-kumar.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
-      "page": "trainer-akash-ghadiyali.html",
-      "viewport": {
-        "width": 1920,
-        "height": 1080
-      },
-      "failures": [],
-      "footer": [
-        {
-          "href": "social-links.html#facebook",
-          "name": "Facebook"
-        },
-        {
-          "href": "social-links.html#instagram",
-          "name": "Instagram"
-        }
-      ],
-      "sections": [],
-      "socialPage": false
-    },
-    {
       "page": "membership.html",
       "viewport": {
         "width": 1920,
@@ -6342,45 +5863,6 @@
       ],
       "sections": [],
       "socialPage": false
-    }
-  ],
-  "incrementalValidation": {
-    "baseVersion": "2.2.0-eu-education",
-    "recheckedPages": [
-      "index.html",
-      "trainers.html",
-      "trainer-magda-karapetyan.html",
-      "trainer-sanj-kumar.html",
-      "trainer-akash-ghadiyali.html",
-      "sitemap.html"
-    ],
-    "newBrowserChecks": 36,
-    "unchangedPages": 46,
-    "unchangedPageHashesVerified": true,
-    "stylesAndScriptsUnchanged": true,
-    "note": "36 new page/viewport checks. Prior coverage for 46 byte-identical pages is retained.",
-    "baseCheckedAt": "2026-11-18T18:37:00.632Z"
-  },
-  "method": "36 new rendered checks across six changed pages; prior checks for 46 byte-identical pages retained. Trainer photo identity and navigation verified separately.",
-  "incrementalHistory": [
-    {
-      "baseVersion": "2.1.2-eu-education",
-      "recheckedPages": [
-        "support.html",
-        "contact.html",
-        "terms.html",
-        "privacy.html",
-        "legal-notice.html",
-        "consumer-rights.html",
-        "cookies.html",
-        "sitemap.html"
-      ],
-      "newBrowserChecks": 48,
-      "unchangedPages": 44,
-      "unchangedPageHashesVerified": true,
-      "stylesAndScriptsUnchanged": true,
-      "note": "48 new checks across eight changed pages; previous checks for 44 byte-identical HTML pages are retained.",
-      "baseCheckedAt": "2026-11-18T18:20:29.440Z"
     }
   ]
 }
