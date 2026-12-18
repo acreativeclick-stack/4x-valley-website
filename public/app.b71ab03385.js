@@ -9,10 +9,22 @@
  function closeMenu(restore=false){if(!menuButton||!mobileNav)return;const wasOpen=menuButton.getAttribute('aria-expanded')==='true';mobileNav.hidden=true;menuButton.setAttribute('aria-expanded','false');$('.menu-open-icon',menuButton)?.removeAttribute('hidden');$('.menu-close-icon',menuButton)?.setAttribute('hidden','');if(restore&&wasOpen)menuButton.focus();}
  menuButton?.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')==='true';mobileNav.hidden=open;menuButton.setAttribute('aria-expanded',String(!open));$('.menu-open-icon',menuButton)?.toggleAttribute('hidden',!open);$('.menu-close-icon',menuButton)?.toggleAttribute('hidden',open);});
  $$('#mobile-nav a').forEach(link=>link.addEventListener('click',()=>closeMenu()));
+ const desktopMenus=$$('.desktop-nav>.nav-dropdown');
+ const hoverMenus=window.matchMedia('(min-width:1321px) and (hover:hover) and (pointer:fine)');
+ desktopMenus.forEach(details=>{
+  details.addEventListener('pointerenter',event=>{
+   if(event.pointerType!=='mouse'||!hoverMenus.matches)return;
+   desktopMenus.forEach(other=>{if(other!==details)other.open=false;});
+   details.open=true;
+  });
+  details.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'&&!details.contains(document.activeElement))details.open=false;});
+  details.addEventListener('focusout',event=>{if(!details.contains(event.relatedTarget))details.open=false;});
+  details.addEventListener('toggle',()=>{if(details.open)desktopMenus.forEach(other=>{if(other!==details)other.open=false;});});
+ });
  document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeMenu(true);$$('.nav-dropdown[open]').forEach(details=>{details.open=false;$('summary',details).focus();});}});
  document.addEventListener('click',event=>{$$('.nav-dropdown[open]').forEach(details=>{if(!details.contains(event.target))details.open=false;});});
  $$('.dropdown-panel a').forEach(link=>link.addEventListener('click',()=>{link.closest('details').open=false;}));
- window.matchMedia('(min-width:1321px)').addEventListener('change',event=>{if(event.matches)closeMenu();});
+ window.matchMedia('(min-width:1321px)').addEventListener('change',event=>{desktopMenus.forEach(details=>{details.open=false;});if(event.matches)closeMenu();});
 
  const chart=$('#lesson-chart');
  if(chart){

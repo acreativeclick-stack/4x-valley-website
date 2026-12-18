@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-18T13:39:53.441Z",
-  "version": "2.3.0-eu-education",
+  "checkedAt": "2026-12-18T14:50:00.755Z",
+  "version": "2.3.1-eu-education",
   "assets": {
-    "css": "styles.4aca3aff77.css",
-    "js": "app.eef2caeb74.js",
+    "css": "styles.2de5cf6ca9.css",
+    "js": "app.b71ab03385.js",
     "privacy": "privacy.623dab795a.js",
     "consentSettings": {
       "available": {
@@ -48,7 +48,7 @@
   "failures": [],
   "consoleErrors": [],
   "passed": true,
-  "method": "Fresh rendered checks of all 48 pages at six widths after shared navigation, footer and trainer removal.",
+  "method": "48 pages rechecked at six widths after the shared desktop-menu behavior and gap correction. Native hover, keyboard and mobile tests are recorded in HOVER_MENU_AUDIT.json.",
   "checks": [
     {
       "page": "index.html",

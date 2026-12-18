@@ -1,7 +1,7 @@
 {
   "name": "4X Valley",
-  "version": "2.3.0-eu-education",
-  "generatedAt": "2026-12-18T13:36:35.482Z",
+  "version": "2.3.1-eu-education",
+  "generatedAt": "2026-12-18T14:43:54.007Z",
   "mode": "eu-education-only",
   "origin": "https://4xvalley.com",
   "pageCount": 48,
@@ -308,8 +308,8 @@
     }
   ],
   "assets": {
-    "css": "styles.4aca3aff77.css",
-    "js": "app.eef2caeb74.js",
+    "css": "styles.2de5cf6ca9.css",
+    "js": "app.b71ab03385.js",
     "privacy": "privacy.623dab795a.js",
     "consentSettings": {
       "available": {

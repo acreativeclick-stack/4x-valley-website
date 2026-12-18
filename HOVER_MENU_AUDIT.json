@@ -1,0 +1,251 @@
+{
+  "checkedAt": "2026-12-18T14:50:00.755Z",
+  "version": "2.3.1-eu-education",
+  "assets": {
+    "css": "styles.2de5cf6ca9.css",
+    "js": "app.b71ab03385.js",
+    "privacy": "privacy.623dab795a.js",
+    "consentSettings": {
+      "available": {
+        "functional": true,
+        "analytics": false,
+        "marketing": false
+      },
+      "retentionDays": 180,
+      "metaPixelId": "",
+      "signature": "738409b721"
+    },
+    "staging": true
+  },
+  "hoverChecks": [
+    {
+      "width": 1321,
+      "label": "Courses",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 71,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1306,
+        "width": 1306
+      }
+    },
+    {
+      "width": 1321,
+      "label": "Learning",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 64,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1306,
+        "width": 1306
+      }
+    },
+    {
+      "width": 1321,
+      "label": "Software",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 66,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1306,
+        "width": 1306
+      }
+    },
+    {
+      "width": 1366,
+      "label": "Courses",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 71,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1351,
+        "width": 1351
+      }
+    },
+    {
+      "width": 1366,
+      "label": "Learning",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 64,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1351,
+        "width": 1351
+      }
+    },
+    {
+      "width": 1366,
+      "label": "Software",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 66,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1351,
+        "width": 1351
+      }
+    },
+    {
+      "width": 1920,
+      "label": "Courses",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 71,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1905,
+        "width": 1905
+      }
+    },
+    {
+      "width": 1920,
+      "label": "Learning",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 64,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1905,
+        "width": 1905
+      }
+    },
+    {
+      "width": 1920,
+      "label": "Software",
+      "opensOnHover": true,
+      "remainsOpenOnLink": true,
+      "closesOnLeave": true,
+      "gap": 0,
+      "controls": {
+        "brokenImages": [],
+        "buttonCount": 20,
+        "controls": 66,
+        "failures": [],
+        "h1": 1,
+        "privacyControls": true,
+        "scrollWidth": 1905,
+        "width": 1905
+      }
+    }
+  ],
+  "keyboardChecks": [
+    {
+      "label": "Courses",
+      "opensWithEnter": true,
+      "tabReachesLink": true,
+      "escapeCloses": true,
+      "escapeRestoresFocus": true
+    },
+    {
+      "label": "Learning",
+      "opensWithEnter": true,
+      "tabReachesLink": true,
+      "escapeCloses": true,
+      "escapeRestoresFocus": true
+    },
+    {
+      "label": "Software",
+      "opensWithEnter": true,
+      "tabReachesLink": true,
+      "escapeCloses": true,
+      "escapeRestoresFocus": true
+    }
+  ],
+  "focusExit": {
+    "closed": true,
+    "focused": "nav-contact"
+  },
+  "mobileChecks": [
+    {
+      "label": "Courses",
+      "links": 9,
+      "noOverflow": true,
+      "opensOnClick": true
+    },
+    {
+      "label": "Trading",
+      "links": 2,
+      "noOverflow": true,
+      "opensOnClick": true
+    },
+    {
+      "label": "Platform",
+      "links": 4,
+      "noOverflow": true,
+      "opensOnClick": true
+    }
+  ],
+  "linkNavigation": {
+    "url": "http://127.0.0.1:8743/trading.html",
+    "heading": "Read the chart. Ask a better question.",
+    "passed": true
+  },
+  "siblingSwitch": {
+    "openCount": 1,
+    "openLabel": "Learning"
+  },
+  "mobileMenuRestoresWarning": true,
+  "consoleErrors": [],
+  "passed": true,
+  "failures": [],
+  "pageCount": 48,
+  "viewportChecks": 288,
+  "nativeHoverChecks": 9,
+  "screenshots": [
+    "review-previews/learning-hover-desktop.jpg",
+    "review-previews/software-hover-desktop.jpg"
+  ]
+}

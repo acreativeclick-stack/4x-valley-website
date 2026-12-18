@@ -1,6 +1,6 @@
 # 4X Valley education website
 
-Version **2.3.0**. Responsive static website with 48 pages, local brand assets,
+Version **2.3.1**. Responsive static website with 48 pages, local brand assets,
 Magnific hero images, risk information and opt-in device-storage controls.
 
 This snapshot is prepared for private technical review and hosting setup.
@@ -42,6 +42,7 @@ The preview is served at `http://127.0.0.1:8743/`.
 - `RISK_WARNING_AUDIT.json`: current warning, layout and default-control checks.
 - `SOCIAL_LINKS_AUDIT.json`: Facebook/Instagram page and footer checks.
 - `RISK_PAGE_AUDIT.json`: six risk-page checks after draft-panel removal; unchanged-page coverage is verified by SHA-256.
+- `HOVER_MENU_AUDIT.json`: native hover, pointer movement, keyboard, mobile and submenu-link checks.
 - `TRAINER_REMOVAL_AUDIT.json`: trainer sections, profiles, portraits and shared links removed; 288 current responsive checks.
 - `CONTACT_FORM_AUDIT.json`: responsive form and native invalid-input checks.
 - `CONTACT_FORM_TEST_REPORT.json`: four email-draft tests; no real email sent.

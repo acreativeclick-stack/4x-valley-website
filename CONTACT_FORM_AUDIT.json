@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-18T13:39:53.441Z",
-  "version": "2.3.0-eu-education",
+  "checkedAt": "2026-12-18T14:50:00.755Z",
+  "version": "2.3.1-eu-education",
   "assets": {
-    "css": "styles.4aca3aff77.css",
-    "js": "app.eef2caeb74.js",
+    "css": "styles.2de5cf6ca9.css",
+    "js": "app.b71ab03385.js",
     "privacy": "privacy.623dab795a.js",
     "consentSettings": {
       "available": {
@@ -867,9 +867,9 @@
   },
   "bodyVerification": {
     "sha256": "a16a2a37f9c066a4db1c77cacba97c6e398fb138be245eb65e65bc3f15417006",
-    "matchesPreviousVersion": "2.2.1-eu-education",
-    "verifiedAt": "2026-12-18T13:39:53.441Z"
+    "matchesPreviousVersion": "2.3.0-eu-education",
+    "verifiedAt": "2026-12-18T14:50:00.755Z"
   },
   "historicalContentAndNativeChecksAt": "2026-11-18T18:37:00.632Z",
-  "method": "Six fresh layout checks. Main content is byte-identical; prior native/content checks retained with their original date."
+  "method": "Six fresh layout checks; unchanged page content retains its separately dated native/content evidence. Contact handler tests rerun against the current application script."
 }
